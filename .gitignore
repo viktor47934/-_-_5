@@ -1,0 +1,12 @@
+build/
+*.exe
+*.dll
+*.obj
+*.lib
+*.pdb
+*.log
+build.log.txt
+__pycache__/
+*.pyc
+.vscode/
+.vs/
